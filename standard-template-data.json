@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.1.0",
-    "generatedAt": "2026-11-30T01:09:23.683202407Z",
+    "version": "1.2.0",
+    "generatedAt": "2026-11-30T01:33:13.011032103Z",
     "templateType": "trip_g",
     "propertyId": "60fd0bfc-cf4b-46f0-a43d-9ec1b9ea081e",
     "homepageId": "01a16261-b9ac-7ffa-838e-c8f51334d147"
@@ -2336,8 +2336,8 @@
                 "title": "Room's Layout",
                 "images": [
                   {
-                    "id": "01a229ff-b019-71d9-ab11-4009466b86c1",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a16261-b9ac-7ffa-838e-c8f51334d147/layout_map_about/1796000951866-pmd7bqmtvl.jpg",
+                    "id": "01a22a15-a297-7eb5-b337-00c254889aa9",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a16261-b9ac-7ffa-838e-c8f51334d147/layout_map_about/1796002390341-455cnd8op5.jpg",
                     "sortOrder": 0,
                     "description": "",
                     "isSelected": true,
